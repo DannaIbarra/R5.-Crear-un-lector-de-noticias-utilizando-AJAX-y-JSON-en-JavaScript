@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #8098B5;
+    font-family: "Book Antiqua", serif;
+}
+
+header {
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-family: "Britannic Bold", sans-serif;
+    font-size: 55px;
+    color: white;
+    margin-bottom: 10px;
+}
+
+header p:first-of-type {
+    font-size: 20px;
+    color: white;
+    margin-bottom: 12px;
+}
+
+#frase {
+    font-size: 32px;
+    font-weight: bold;
+    color: white;
+}
+
+main {
+    display: flex;
+    gap: 25px;
+    padding: 20px;
+}
+
+#noticia-principal {
+    background-color: white;
+    width: 45%;
+    height: 615px;
+    border-radius: 40px; /* Esta línea crea la esquina redondeada */
+    padding: 20px;
+    overflow: hidden; /* <--- AGREGA ESTA LÍNEA AQUÍ. Esto recorta la imagen para que no se salga. */
+    position: relative; /* Importante si la imagen tiene position: absolute, pero con esto suele bastar */
+}
+
+#noticia-principal img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+#categorias {
+    width: 55%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+article {
+    background-color: white;
+    border-radius: 25px;
+    padding: 15px;
+}
+
+article:last-child {
+    grid-column: span 2;
+}
+
+#categorias {
+    width: 55%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+article {
+    background-color: white;
+    border-radius: 25px;
+    padding: 15px;
+    height: 380px; /* <--- Añade esto para controlar la altura de las tarjetas de categorías */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Añade esto para controlar también las imágenes dentro de las categorías */
+article img {
+    width: 100%;
+    height: 140px; 
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+article:last-child {
+    grid-column: span 2;
+    height: 220px; /* <--- Hacemos que la última categoría (la de abajo a lo ancho) sea más compacta si lo deseas */
+}
+
+article:last-child img {
+    display: none; /* O si la última (horóscopos) no lleva imagen, esto la oculta para ahorrar espacio */
+}
